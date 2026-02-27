@@ -1,0 +1,11 @@
+RESUME: Priya Sharma
+Email: priya.sharma_tech@gmail.com
+Phone: +91-9876543210
+Location: Bengaluru, India
+Aadhaar Number: 4123 5432 9876
+PAN: ABXPR9876Y
+
+Summary:
+Senior Software Engineer with 5 years of experience at TechCorp India. 
+My previous manager, Rahul Verma, recommended I apply for this position. 
+Salary expected: Paid direct deposit to ICICI Bank, IFSC Code: ICIC0001234.

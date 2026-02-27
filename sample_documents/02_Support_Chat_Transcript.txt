@@ -1,0 +1,8 @@
+--- CHAT TRANSCRIPT ---
+Agent: Hello, welcome to HDFC Bank Support. How can I help you today?
+Customer: Hi, this is Rajesh Gupta. I lost my credit card while traveling in Mumbai.
+Agent: I can help with that, Rajesh. For security, please confirm your 16-digit card number.
+Customer: It's 4321 8765 0987 1111.
+Agent: Thank you. And what is the registered email address and phone number on the account?
+Customer: The email is rajesh.gupta.mumbai@yahoo.co.in and my phone is 9123456780.
+Agent: Your card has been blocked. We will send a replacement to your home in Andheri West.

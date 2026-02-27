@@ -1,0 +1,12 @@
+Record ID: 194829
+Patient Name: Ramesh Kumar
+Age: 45
+Gender: Male
+Phone: +91-9876543210
+Email: ramesh.k.1979@gmail.com
+Aadhaar: 4192 8303 1827
+Address: 142, Sector 15, Chandigarh, India
+
+Medical History: Patient arrived at Max Hospital complaining of mild chest pain.
+Diagnosis: Hypertension and Type 2 Diabetes.
+Prescription: Metformin 500mg twice daily. He paid with his Credit Card: 4321 8765 0987 1111.
